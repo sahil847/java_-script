@@ -1,2 +1,2 @@
-# java_-script
+# java-script
 java code and Notes
